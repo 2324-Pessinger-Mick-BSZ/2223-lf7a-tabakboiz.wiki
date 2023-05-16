@@ -18,6 +18,11 @@ Der Sensor muss zwingend in folgender Reihenfolge eingesteckt werden; rot, blau,
 
 
 
+**# Python Skript für Node Red angepasst:**
+
+**# Python Skript für die Datenbank angepasst:**
+
+
 
 
 

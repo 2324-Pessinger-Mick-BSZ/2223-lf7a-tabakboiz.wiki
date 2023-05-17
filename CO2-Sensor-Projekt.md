@@ -15,7 +15,7 @@ Das raspi_server Skript wird auf dem Raspberry, an dem der Sensor angeschlossen 
 
 Für OPCUA braucht man einen OPCUA Client, in welchem sich man mit dem Server connecten muss.
 
-Für die Mqttc publizierten Daten muss man node red auf seinem Rechner installiert haben und dieses über die Commando zeilen ausführen. Dann kann man über localhost/ui auf das Dashboard zugreifen.
+Für die Mqttc publizierten Daten muss man node red auf seinem Rechner installiert haben und dieses über die Commando zeilen ausführen. Dann kann man über localhost:1880/ui auf das Dashboard zugreifen.
 
 ## sql_client Skript
 

@@ -6,9 +6,9 @@ Der Sensor muss zwingend in folgender Reihenfolge eingesteckt werden; rot, blau,
 
 ![image](https://github.com/2324-Pessinger-Mick-BSZ/2223-lf7a-tabakboiz/assets/132893260/bdfd23b1-6b6a-40fb-bbc9-25c72a539247)
 
-# **Python Test Skript:**
+# **Benötigte Skripts**
 
-![image](https://github.com/2324-Pessinger-Mick-BSZ/2223-lf7a-tabakboiz/assets/132893260/9bad254e-fd9e-43df-b027-197ec11881d3)
+
 
 # **Python Test Skript angepasst für OPCUA:**
 
@@ -20,9 +20,19 @@ Der Sensor muss zwingend in folgender Reihenfolge eingesteckt werden; rot, blau,
 
 # **Python Skript für Node-red angepasst:**
 
+Dazu wird ein Mqttc Client verwendet. Dieser verbindet sich zum Localhost auf dem Port 1883. 
+Die Daten werden in einem Objekt übergeben.
+Die Daten werden dann unter das Topic "home/air" übergeben.
+
 # **Dashboard für Daten erstellt:**
 
-# **Python Skript für die Datenbank angepasst:**
+Daten werden über das Topic "home/air" geholt.
+In den jeweiligen Funktionen werden die Keys der jeweiligen Attribute aufgerufen.
+Am Ende wird es an einem Chart geschickt, welcher die Darstellung der Attribute übernimmt
+
+# **Client Script für SQL**
+
+Client wird 
 
 
 
